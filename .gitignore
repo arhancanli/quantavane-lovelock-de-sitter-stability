@@ -3,3 +3,7 @@ __pycache__/
 *.log
 *.aux
 *.out
+programs/charged_gb6/charged_gb6
+programs/charged_gb6/lines/
+programs/charged_gb6/all/
+programs/charged_gb6/*.txt
