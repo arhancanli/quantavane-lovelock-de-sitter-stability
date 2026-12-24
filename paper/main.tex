@@ -3,26 +3,26 @@
 \usepackage{amsmath,amssymb,amsthm,url}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}{Lemma}
+\newtheorem*{corollary}{Corollary}
 \theoremstyle{remark}\newtheorem*{remark}{Remark}
 \newcommand{\s}{\sigma}\newcommand{\la}{\lambda}\newcommand{\al}{\alpha}\newcommand{\g}{\gamma}\newcommand{\rs}{r_*}\newcommand{\ka}{\kappa}\newcommand{\ta}{\tau}
 \newcommand{\re}{\operatorname{Re}}
 \emergencystretch=1.5em
 \title{Low multipoles decide: static Lovelock black holes\\ with a positive cosmological constant or with charge}
 \author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
-\date{Preprint, version 1.0, 24 December 2026. Not peer reviewed.}
+\date{Preprint, version 2.0, 24 December 2026. Not peer reviewed.}
 \begin{document}
 \maketitle
 \begin{abstract}\noindent
-A static black hole of Lovelock gravity is unstable at large multipole number $l$ unless two functions of the radius, $T$ and $1/T$, are convex outside the horizon (Takahashi and Soda). For a neutral hole with cosmological constant $\Lambda\le0$ this test is exact. We study what replaces it when $\Lambda>0$ or when there is charge.
-For $\Lambda>0$ we prove that no mode grows if $T$ and $T^{-1/(D-1)}$ are convex between the black hole horizon and the cosmological horizon; the exponent cannot be improved for any $D\ge5$. When the two horizons are close to each other we find the exact threshold for every $l$ and the growth rate. In Gauss--Bonnet gravity this gives closed values for the onset of the $l=2$ instability that Cuyubamba, Konoplya and Zhidenko discovered numerically, and for positive coupling and $D\ge7$ we prove that $l=2$ is the only multipole that can grow.
-For charged holes we give the near-horizon criterion for every Lovelock theory in closed form. It never gives a scalar instability of extremal Gauss--Bonnet holes with $\Lambda\le0$ and positive coupling. But already in cubic Lovelock gravity, $D=7$, $\Lambda=0$, there is a charged hole for which $T$ and $1/T$ are convex and $l=2$ modes grow. \emph{Limits:} single modes of the linearised equations; the master equations are those of Takahashi and Soda and of Takahashi, tested by us in the full field equations at random points.
+A static black hole of Lovelock gravity is unstable at large multipole number $l$ unless two functions of the radius, $T$ and $1/T$, are convex outside the horizon (Takahashi and Soda). For a neutral hole with cosmological constant $\Lambda\le0$ this test is exact. For $\Lambda>0$ it is not: Cuyubamba, Konoplya and Zhidenko found numerically a growing mode with $l=2$ that it does not see. We prove that nothing more has to be added. For a neutral ghost-free hole between a black hole horizon and a cosmological horizon, in every Lovelock theory and every $D\ge5$, no mode grows if and only if $T$ and $1/T$ are convex between the horizons and no scalar mode with $l=2$ grows. So the known stability diagrams of Gauss--Bonnet holes in $D=5$ and $6$, drawn from $l=2$ and from large $l$, miss no multipole. A closed condition that suffices for every $l$ is that $T$ and $T^{-1/(D-1)}$ are convex; the exponent is optimal. For horizons close to each other we find the threshold for every $l$ and the growth rate, and in Gauss--Bonnet gravity a convergent series for the threshold of $l=2$ with its first correction.
+With charge the test at large $l$ fails also for $\Lambda=0$: in cubic Lovelock gravity, $D=7$, there is a charged hole for which $T$ and $1/T$ are convex and $l=2$ modes grow. We give the near-horizon criterion for every Lovelock theory in closed form, and a sufficient criterion for the absence of growing scalar modes. \emph{Limits:} single modes of the linearised equations; the master equations are those of Takahashi and Soda and of Takahashi, tested by us in the full field equations at random points.
 \end{abstract}
 
 \section{Introduction}
 \subsection{What was known}\label{known}
 Takahashi and Soda \cite{TS3,TS4} derived master equations for all perturbations of static black holes in every Lovelock theory, in terms of one function $T(r)$. Tensor modes are stable if and only if $T''\ge0$, vector modes are stable, and scalar modes of large $l$ grow if $1/T$ is not convex somewhere outside the horizon. In \cite{C1} we proved that for $\Lambda\le0$, without charge, this test at large $l$ decides for all $l$.
 
-For $\Lambda>0$ it does not. Cuyubamba, Konoplya and Zhidenko \cite{CKZ} discovered in 2016, by numerical integration, that Gauss--Bonnet--de~Sitter holes in every $D\ge5$ have a growing mode with $l=2$ which the test at large $l$ does not see; they called it the $\Lambda$-instability and tabulated the critical coupling. Chen and Li \cite{CL} studied charged and neutral Gauss--Bonnet holes with $\Lambda$ in the limit $D\to\infty$, gave a closed condition for every $l$, and found $l=2$ to be the most unstable mode; see Section~\ref{comp}.
+For $\Lambda>0$ it does not. Cuyubamba, Konoplya and Zhidenko \cite{CKZ} discovered in 2016, by numerical integration, that Gauss--Bonnet--de~Sitter holes in every $D\ge5$ have a growing mode with $l=2$ which the test at large $l$ does not see; they called it the $\Lambda$-instability and tabulated the critical coupling. In $D=5$ and $6$ they drew the unstable region as the union of the region of this instability and the region at large $l$ \cite[Figures~4 and~5]{CKZ}, and \cite{KZ2} describes the full region in the same way. That the union is complete was a numerical finding. Chen and Li \cite{CL} studied charged and neutral Gauss--Bonnet holes with $\Lambda$ in the limit $D\to\infty$, gave a closed condition for every $l$, and found $l=2$ to be the most unstable mode; see Section~\ref{comp}.
 
 For charged holes in Einstein gravity with $\Lambda>0$ an instability at low $l$ was found by Konoplya and Zhidenko \cite{KZ3}. Cardoso, Lemos and Marques \cite{CLM} derived it analytically when the horizons are close to each other; Theorem~\ref{D} uses the same method, which goes back to \cite{CaL,Mol}. Dias and Santos \cite{DS} explained it by the near-horizon geometry of the extremal hole. Takahashi \cite{Tak1,Tak} derived the master equations of charged Lovelock holes; the scalar type is a coupled system for two functions. Cai, Li and Sun \cite{CLS} evaluated its near-horizon limit numerically for Gauss--Bonnet gravity with $\Lambda>0$.
 
@@ -41,6 +41,12 @@ $1/T$ is convex if and only if $J\ge0$, $T$ if and only if $J\le2$, and $T^{-b}$
 A \emph{growing mode} is a solution of the linearised equations proportional to $e^{\s t}$, $\re\s>0$, for one harmonic, smooth at the future event horizon and at the future cosmological horizon. Modes with $l=0,1$ carry no dynamics \cite{TS3}.
 
 \subsection{Results for $\Lambda>0$}\label{res}
+Theorem~\ref{one} is the main result. It replaces Theorem~2 of version 1.0, which needed a condition on signs and is now Lemma~\ref{onel}(b); the numbers of all other theorems up to~\ref{B} are those of version 1.0.
+\setcounter{theorem}{1}
+\begin{theorem}[the mode $l=2$ decides]\label{one} Assume \emph{(H1)}, \emph{(H2)} and $n\ge3$. No mode grows if and only if $T$ and $1/T$ are convex on $(r_h,r_c)$ and no scalar mode with $l=2$ grows.\end{theorem}
+(H1) and (H2) say: a round horizon, two simple horizons with $f>0$ between them, no ghosts. Under these conditions, if $T$ and $1/T$ are convex and some mode of any type grows, then the scalar mode with $l=2$ grows. Whether it does is a question about one solution of one linear equation: let $u$ be the solution of \eqref{ueq} with $\s=0$, $\g=2(n+1)$ that is regular at $r_h$ with $u(r_h)=1$; the mode grows if and only if $u$ has a zero in $(r_h,r_c)$ (Section~\ref{sAC}). The theorem does not say which multipoles grow besides $l=2$. The condition on $1/T$ cannot be dropped: in floating point, for $D=5$, $r_h/r_c=0.3$ and $\al/r_h^2=0.3445$ in Gauss--Bonnet gravity, $l=3$ grows and $l=2$ does not, and there $1/T$ is not convex.
+
+\setcounter{theorem}{0}
 \begin{theorem}\label{A} Assume \emph{(H1)}, \emph{(H2)} and $n\ge3$.
 \begin{enumerate}\setlength{\itemsep}{1pt}
 \item[(a)] No vector mode grows. No tensor mode grows if and only if $T$ is convex on $(r_h,r_c)$.
@@ -50,8 +56,7 @@ A \emph{growing mode} is a solution of the linearised equations proportional to 
 \end{enumerate}\end{theorem}
 So ``$T$ and $T^{-1/(n+1)}$ convex'' is sufficient and ``$T$ and $1/T$ convex'' is necessary for the absence of growing modes. In speeds, $c_S\ge\frac{n-1}{n+1}\,c_V$ takes the place of $c_S\ge0$. Parts (a) and (b) are the arguments of Takahashi and Soda, written for two horizons.
 
-\begin{theorem}[one multipole decides]\label{C} Assume \emph{(H1)}, \emph{(H2)}, $J\ge0$, and let $\g_0>n$ be an eigenvalue. If $J-2X/H$, taken at $\g_0$, changes its sign at most once on $(r_h,r_c)$, from $-$ to $+$, and no scalar mode with $\g_0$ grows, then none with $\g\ge\g_0$ grows.\end{theorem}
-
+\setcounter{theorem}{2}
 \begin{theorem}[$r_h$ close to $r_c$]\label{D} Fix $W$ except for $\la$, and let holes with \emph{(H1)} tend to a limit in which $f$ has a double zero $r_0$ with $W'>0$ and $T'>0$. Put $J_0=J(r_0)$. Near the limit the scalar $l$-mode grows if $J_0<2n/\g$ and does not grow if $J_0>2n/\g$. In the first case the largest growth rate satisfies
 \begin{equation}\label{rate}\frac\s\ka\ \longrightarrow\ \sqrt{\frac94-\frac{\g J_0}n}-\frac12,\qquad \ka=\tfrac12f'(r_h).\end{equation}\end{theorem}
 
@@ -60,9 +65,10 @@ So ``$T$ and $T^{-1/(n+1)}$ convex'' is sufficient and ``$T$ and $1/T$ convex'' 
 \begin{enumerate}\setlength{\itemsep}{1pt}
 \item[(a)] $\al<0$: no scalar mode grows. No mode grows if and only if $y_h\ge-c_n$, $c_n=\frac{n-4+\sqrt{5n^2-20n+24}}{n+1}$.
 \item[(b)] $\al>0$, $D\ge7$: scalar modes with $l=2$ are the only ones that can grow.
-\item[(c)] $\al>0$, $D=6$: tensor modes grow if and only if $y_h>\frac{2\sqrt6}5$. If $y_h\le\frac45$, no mode grows if and only if no scalar mode with $l=2$ grows. $D=5$: no mode grows if and only if $y_h\le\frac12$ and no scalar mode with $l=2$ grows.
+\item[(c)] $\al>0$, $D=5$: no mode grows if and only if $y_h\le\frac12$ and no scalar mode with $l=2$ grows. $D=6$: no scalar mode grows if and only if none with $l=2$ grows, for every $y_h$; tensor modes grow if and only if $y_h>\frac{2\sqrt6}5$. If $y_h\le\frac12$ ($D=5$) or $y_h\le\frac45$ ($D=6$) and a scalar $l$-mode grows, then all scalar modes with $2\le l'<l$ grow.
 \item[(d)] $\al>0$: no mode grows if $y_h\le2t_c/(n+1)$.
 \item[(e)] $\al>0$, $r_h/r_c\to1$ with $\al/r_0^2=a$ fixed: modes with $l=2$ grow if $a>a_c$ and do not grow if $a<a_c$, where $a_c=t_c/(4-2t_c)$.
+\item[(f)] $\al>0$, $D=5$ or $6$: for every $L\ge2$ there are holes with $T$ and $1/T$ convex for which the scalar modes $l=2,\dots,L$ all grow.
 \end{enumerate}\end{theorem}
 \begin{center}\small\begin{tabular}{c|cccccc}
 $D$&5&6&7&8&9&10\\\hline
@@ -71,7 +77,24 @@ $a_c$&$1/4$&0.43649&0.65587&0.89564&1.14564&$7/5$\\
 $2a_c/((n-1)(n-2))$&0.2500&0.1455&0.1093&0.0896&0.0764&0.0667\\
 \cite{CKZ}, Table I, $r_H=r_C$&&0.146&0.109&0.089&&
 \end{tabular}\end{center}
-The numbers $\pm\frac12$ in $D=5$ and $\pm\frac{2\sqrt6}5$ in $D=6$ are thresholds at large $l$; Konoplya and Zhidenko \cite[(22), (25), (28)]{KZ2} gave them in closed form for every $\Lambda$, after Dotti, Gleiser and Beroiz \cite{DG,GD,BDG} for $\Lambda=0$. New here is what holds for all $l$. The polynomial behind $t_c$ is $2n(n-1)-n(n+5)t+(2n+3)t^2$. By (e) the $l=2$ instability exists for large $\al$ in every $D\ge5$, as found in \cite{CKZ}.
+The numbers $\pm\frac12$ in $D=5$ and $\pm\frac{2\sqrt6}5$ in $D=6$ are thresholds at large $l$; Konoplya and Zhidenko \cite[(22), (25), (28)]{KZ2} gave them in closed form for every $\Lambda$, after Dotti, Gleiser and Beroiz \cite{DG,GD,BDG} for $\Lambda=0$. New here is what holds for all $l$. The polynomial behind $t_c$ is $2n(n-1)-n(n+5)t+(2n+3)t^2$. By (e) the $l=2$ instability exists for large $\al$ in every $D\ge5$, as found in \cite{CKZ}. In version 1.0 part (c) was proved in $D=6$ for $y_h\le\frac45$ only.
+
+\begin{corollary}[the stability diagrams in $D=5$ and $6$] Let $\al>0$ and $D=5$ or $6$. Among the holes of Theorem~\ref{G}, those with a growing mode, of any type and any $l$, are exactly the holes in which the scalar mode with $l=2$ grows, together with the holes with $y_h>\frac12$ ($D=5$) or $y_h>\frac{2\sqrt6}5$ ($D=6$), in which scalar modes ($D=5$) or tensor modes ($D=6$) of every sufficiently large $l$ grow.\end{corollary}
+This follows from Theorem~\ref{G}(c), Theorem~\ref{one} and Theorem~\ref{A}(a),(b). It is the union that Cuyubamba, Konoplya and Zhidenko drew: Figure~4 of \cite{CKZ} for the scalar modes in $D=5$, Figure~5 for $D=6$. They found the two parts by numerical work. The corollary says that for $\al>0$ no other multipole enlarges the unstable region in these two diagrams. It says nothing about the accuracy of the drawn curves. By (f) higher multipoles do grow in some of these holes, but never without $l=2$ as long as $T$ and $1/T$ are convex.
+
+For holes whose horizons are not infinitely close, the threshold of (e) continues as a series. Let $r_m=\sqrt{r_hr_c}$, $\delta=\frac12\ln\frac{r_c}{r_h}$ and
+\[t(r)=\frac{n+1}2\Bigl(1-\frac{1+4\al\la}{(1+2\al\psi(r))^2}\Bigr),\qquad\mbox{so that } t(r_h)=\tfrac{n+1}2\,y_h .\]
+\setcounter{theorem}{9}
+\begin{theorem}[the threshold as a series]\label{ser} Let $\al>0$ and $D\ge5$. There are $\delta_0>0$, which depends only on $D$, and an even function $\hat t(\delta)$, given by a convergent power series for $|\delta|<\delta_0$,
+\[\hat t(\delta)=t_c+b\,\delta^2+O(\delta^4),\]
+such that for all holes as in Theorem~\ref{G} with $\delta<\delta_0$: if $t(r_m)>\hat t(\delta)$, a scalar mode with $l=2$ grows; if $t(r_m)\le\hat t(\delta)$, no mode of any type and any $l$ grows. The number $b$ is given in closed form in \eqref{bform}:\end{theorem}
+\setcounter{theorem}{4}
+\begin{center}\small\begin{tabular}{c|ccccccc}
+$D$&5&6&7&8&9&10&11\\\hline
+$t_c$&$2/3$&0.932185&1.134850&1.283485&1.392335&$28/19$&1.536150\\
+$b$&$-8/3$&$-2.171042$&$-1.151422$&0.009627&0.940703&1.425102&1.360133
+\end{tabular}\end{center}
+So to first order the threshold depends only on $t$ at the geometric mean of the two horizons. $\delta_0$ is not explicit, and we give no bound for the $O(\delta^4)$. In floating point the two terms agree with the proved bounds of Section~\ref{comp} for $D=5$, $r_h/r_c=0.9$ and for $D=6$, $r_h/r_c=0.884$; for $D=5$, $r_h/r_c=0.7$ they give a coupling that is about $3\%$ too small.
 
 \subsection{Results with charge}
 Now $W(\psi)=\mu/r^{n+1}-Q^2/r^{2n}$, with $T$, $\ta$, $\rho$, $J$ as before and $X=\frac n2\,[(n+1)\mu-2nQ^2r^{1-n}]/T$. The scalar modes are described by Takahashi's $2\times2$ system \cite[(70)--(72)]{Tak}. For it, ``growing mode'' means an eigenfunction with eigenvalue $-\s^2<0$; see Section~\ref{sch}. We take $l\ge2$ throughout; with charge there is also one electromagnetic mode for $l=1$, which we do not treat.
@@ -96,10 +119,24 @@ Part (a) is a statement on the horizon only. In $D=5$ the function $1/T$ can be 
 \begin{theorem}[three horizons close together]\label{T} Let charged Gauss--Bonnet holes, $\al>0$, tend to a triple zero $r_0$ of $f$, where the inner, the event and the cosmological horizon meet, and let $a=\al/r_0^2$. Near the limit the $l=2$ mode grows if $P(a)>0$ and does not if $P(a)<0$,
 \[P(a)=(n-1)(n^2-5n+2)+4(n-4)(n^2-5n+2)\,a+4(n-2)(n-3)(n-7)\,a^2 .\]
 So it grows for $a>\frac12$ in $D=5$, never in $D=6$, for $a<\frac12$ in $D=7$, for $a<\frac{4+\sqrt{46}}6$ in $D=8$, and for every $a>0$ in $D\ge9$.\end{theorem}
-In $D=5$ this is $\al_{\mathrm{GB}}/r_0^2>\frac14$. It explains two numerical observations of \cite{CLS}: a critical value of about $0.25$ in $D=5$, and violations of the near-horizon bound for every coupling from $D=9$ on, while they disappear for strong coupling in $D=7$ and $8$. (In $D=6$ they find violations away from the triple zero; Theorem~\ref{T} says nothing about these.)
+The same limit in $D=4$, for a scalar field and for static axial modes in Einstein--Maxwell theory, was studied by Coates \cite{Coa}. In $D=5$ the condition is $\al_{\mathrm{GB}}/r_0^2>\frac14$. Theorem~\ref{T} explains two numerical observations of \cite{CLS}: a critical value of about $0.25$ in $D=5$, and violations of the near-horizon bound for every coupling from $D=9$ on, while these disappear for strong coupling in $D=7$ and $8$. (In $D=6$ they find violations away from the triple zero; the theorem says nothing about these.)
 
 \begin{theorem}[charge breaks the test, $\Lambda=0$]\label{X} Let $D=7$ and $W=\psi+\frac7{10}\psi^2-\frac12\psi^3$. The extremal hole with $r_h=1$, $Q^2=\frac{27}{20}$, $\mu=\frac{51}{20}$ is asymptotically flat, has $W'>0$ and $T'>0$, and $T$ and $1/T$ are strictly convex for $r\ge1$. It has growing scalar modes with $l=2$, and so have all non-extremal holes near it.\end{theorem}
 The three effective squared speeds are positive everywhere outside, so nothing is wrong at large $l$. Numerically the instability at $l=2$ and $l=3$ persists for $Q^2$ up to $3\%$ below the extremal value. A cubic term is needed because $J(r_h)$ contains $W'''$: it can be made small without touching $\ta$ and $k$, and then the off-diagonal entry in \eqref{U} wins. In Gauss--Bonnet gravity $W'''=0$ and Theorem~\ref{GC}(a) holds.
+
+The next theorem is a tool. It reduces the absence of growing scalar modes for charged holes to inequalities for functions of one variable.
+\setcounter{theorem}{10}
+\begin{theorem}[charge, a sufficient criterion]\label{crit} Let $n\ge3$, $l\ge2$, $Q\ne0$, and let $W$ be any polynomial. Let $I$ be the region outside the black hole horizon, up to the cosmological horizon if there is one, and let $f>0$, $W'>0$ and $T'>0$ on $I$, and $W'>0$ also at the black hole horizon. Put $\xi=n^2(n-1)Q^2r^{1-n}/T$. For continuous, piecewise smooth functions $\theta$, $\varphi$ on $I$ let
+\begin{gather*}R=\Bigl(\frac\g n-f\theta\Bigr)\Bigl(\rho-\frac{2\ta X}H\Bigr)+r(f\theta)'+f\theta-f\theta^2,\\ R_1=\g\Bigl(1+\frac{2\xi}{nH}\Bigr)+r(f\varphi)'-(n-1)f\varphi-\frac{2\xi}H\,f\varphi-f\varphi^2 .\end{gather*}
+If there are $\theta$, $\varphi$ with
+\begin{equation}\label{crit1}R_1>0\quad\mbox{and}\quad R\,R_1\ \ge\ \frac{m\ta\xi}{H^2}\Bigl(\frac{2\g}n-f\theta-f\varphi\Bigr)^2\qquad\mbox{on }I,\end{equation}
+then no scalar mode with this $l$ grows. For $\varphi=0$ and $\frac1\theta=\frac n\g\bigl(f+\frac{HZ}{2\ta X}\bigr)$, $Z=rf'+s>0$, condition \eqref{crit1} is
+\begin{equation}\label{crit2}\frac{JHZ^2}{2X}-s^2-d\,s-f\Bigl(rs'+\frac{\ta X}Hs\Bigr)+f\xi\Bigl(\frac{mZ}{XH}-\frac2n\Bigr)\ \ge\ \frac{2m\xi}{X(nH+2\xi)}\Bigl(Z+\frac{f\ta X}H\Bigr)^2 .\end{equation}\end{theorem}
+No condition on $\theta$, $\varphi$ at the ends of $I$ is needed, and the horizon may be extremal. The criterion is sufficient; we do not claim that it is necessary. Without charge and with $s=0$, \eqref{crit2} is $J\ge0$, the condition of \cite{C1}. At an extremal horizon $\theta=\varphi=rf'/(4f)$ turns \eqref{crit1} into the condition that $U+\frac k4\ge0$, so in the limit of Theorem~\ref{F}(a) nothing is lost.
+
+\emph{Open.} For Gauss--Bonnet holes in $D=6$ with $\al>0$ and $\Lambda\le0$ sampling in floating point suggests that suitable $\theta$, $\varphi$ exist whenever $T''(r_h)\ge0$, except perhaps for large, nearly extremal anti-de~Sitter holes. Then $T''(r_h)\ge0$ would be the exact condition for these holes. We do not claim this: when this version was written, 12 of the 22 parts of a computation with interval arithmetic were complete, four had ended with undecided boxes and six were still running.
+
+In Einstein gravity the absence of growing scalar modes of charged holes with $\Lambda\le0$ is known: by Kodama and Ishibashi \cite{KI} for $\Lambda=0$ in $D=4,5$, by Vitchev \cite{Vi} for $\Lambda=0$ in $D=6$ to $11$, every charge, with a computer-assisted proof, and by \cite{C2} for $\Lambda<0$ in every $D$, for fixed metric and electric potential at infinity.
 
 \subsection{Comparison with numerical results and with large $D$}\label{comp}
 \emph{Holes with $r_h/r_c<1$.} For these we have no closed threshold. Section~\ref{num} gives a method for two-sided bounds; the result is a computer-assisted proof for 19 pairs $(D,r_h/r_c)$. In the units of \cite{CKZ}, $\hat\al=2\al/((n-1)(n-2)r_h^2)$:
@@ -112,17 +149,19 @@ $D$&$r_h/r_c$&no growth at $\hat\al=$&growth at $\hat\al=$&$D$&$r_h/r_c$&no grow
 \end{tabular}\end{center}
 ``No growth'' means no scalar mode with any $l\ge2$ and no tensor mode, ``growth'' a mode with $l=2$. (Entries rounded to four digits; the exact values are in the repository.) All 15 entries of Table~I of \cite{CKZ} agree with our numerical thresholds to less than $0.001$.
 
+\emph{The order of the multipoles.} Verification packages deposited by Ignatius \cite{Ig} belong to a paper on neutral Gauss--Bonnet holes with $\Lambda=0$ in $D=5$ and $6$ whose text we have not found. According to them the growing tensor modes are those with $l\ge l_t$ for some $l_t$ (proved), and the same for scalar modes in $D=5$ is named as an open problem, checked numerically at 29 masses. Theorem~\ref{one} does not answer this question: it needs $J\ge0$, where growth begins at small $l$; for $\Lambda=0$ scalar modes grow only if $J<0$ somewhere, and then those of every sufficiently large $l$ do.
+
 \emph{Large $D$.} Chen and Li \cite[(4.17)]{CL} give a closed condition for $D\to\infty$. For neutral holes it agrees with the large-$D$ limit of the master equation used here if $\Lambda=0$ or $\al=0$. For $\al>0$ and $\Lambda>0$ together we have not been able to bring the two into agreement, and the comparison is open. No statement of the present paper depends on it.
 
 \subsection{Limits}\label{lim}
 \begin{itemize}\setlength{\itemsep}{0pt}
 \item Single modes of the linearised equations. No rate of decay, no sums of infinitely many modes, nothing non-linear.
 \item The master equations are cited. We put them into the full linearised field equations, computed from the metric without any formula for black holes, with exact arithmetic modulo a prime at random points: the neutral scalar, vector and tensor equations with a cubic term in $D=7$, and the charged scalar system in $D=5$ to $9$, with a cubic term from $D=7$ on. All field equations were satisfied. This is a test, not a proof.
-\item Open: a closed threshold for $r_h/r_c<1$; $D=6$ with $\frac45<y_h\le\frac{2\sqrt6}5$ in Theorem~\ref{G}(c); charged holes with $\Lambda\le0$ in Gauss--Bonnet gravity, where more than 3000 random holes with $T$ and $1/T$ convex, each tested for one $l\in\{2,3,4\}$ in floating point, showed no growing mode, but we have no proof; rotation.
+\item Open: a closed threshold for $r_h/r_c<1$; which multipoles grow for $\al>0$ in $D=5$ if $y_h>\frac12$ and in $D=6$ if $y_h>\frac45$, and in general Lovelock theories; charged holes with $\Lambda\le0$ in Gauss--Bonnet gravity, where more than 3000 random holes with $T$ and $1/T$ convex, each tested for one $l\in\{2,3,4\}$ in floating point, showed no growing mode, but we have no proof (see after Theorem~\ref{crit}); rotation.
 \end{itemize}
 
 \subsection{The search for earlier work}\label{search}
-We have not found Theorems~\ref{A}(c),(d), \ref{C}, \ref{G}(b), \ref{GC}, \ref{T}, \ref{X}, \ref{B} or the closed thresholds in the literature. On 24 December 2026 we looked at the lists of papers citing \cite{CKZ,KZ2,TS4,Tak1,Tak,CLS,CL,CLM} in INSPIRE, and those citing \cite{CKZ} also in Semantic Scholar, by title; INSPIRE full text for ``S-deformation'' with ``Lovelock'' or ``Gauss--Bonnet'' and for ``near-Nariai''; the arXiv listings of gr-qc and hep-th for October to December 2026, by words in the titles; DataCite, which contains Zenodo; and OpenAlex, HAL, GitHub and MathOverflow with a few queries each. Most papers were not read in full. Not reached: OSF, Google Scholar, ADS, the search of hexagonmath.org.
+We have not found Theorems~\ref{one}, \ref{A}(c),(d), \ref{G}(b),(c), \ref{GC}, \ref{T}, \ref{X}, \ref{B}, \ref{ser}, \ref{crit} or the closed thresholds in the literature. The search was made mostly by title, so this is weak evidence. For version 1.0 (24 December 2026) we looked at the lists of papers citing \cite{CKZ,KZ2,TS4,Tak1,Tak,CLS,CL,CLM} in INSPIRE, and those citing \cite{CKZ} also in Semantic Scholar; INSPIRE full text for ``S-deformation'' with ``Lovelock'' or ``Gauss--Bonnet'' and for ``near-Nariai''; the arXiv listings of gr-qc and hep-th for October to December 2026; DataCite, which contains Zenodo; and OpenAlex, HAL, GitHub and MathOverflow with a few queries each. For version 2.0, on the same day, a second search was made with Theorem~\ref{one} in mind: the titles of all papers that cite one of 19 papers on this subject in INSPIRE, among them \cite{TS3,TS4,Tak1,Tak,DG,GD,BDG,KZ3,RTW,CKZ,KZ2,CL,CLS} (741 titles); the titles in gr-qc and hep-th for October to December (5310); DataCite for 2026 by words; HAL; and GitHub, there also branches, pull requests and issues of three repositories. For it \cite{CKZ} and \cite{KZ2} were read completely, and about twenty other papers in abstract. Theorems~\ref{ser} and~\ref{crit} were looked for in these lists only. Not reached: OSF, Google Scholar, ADS, the search of hexagonmath.org.
 
 \section{Energy and S-deformation}\label{sen}
 \begin{lemma}\label{L1} Replace the sphere in \eqref{metric} by a space of constant curvature $K\in\{1,0,-1\}$ and the $1$ in $f$ by $K$. Then \emph{(H1)}, \emph{(H2)} imply $K=1$ and $\mu>0$. Moreover $\psi>0$, so $f<1$; $X$ decreases; and $f/r^2$ has exactly one critical point in $(r_h,r_c)$, where $X=n$ and $H=\g$.\end{lemma}
@@ -136,18 +175,19 @@ Let $g=T'/(HT)^2$, so that $rg'/g=-\rho+2\ta X/H$. In \cite[(8)]{C1} the scalar 
 So there is none if $E\ge0$. Conversely, if $E[v]<0$ for some $v$ that is smooth on $[r_h,r_c]$, there is one.\end{lemma}
 \begin{proof} By \cite[Lemma 2]{C1} the mode is smooth at the future event horizon if and only if $e^{-\s\rs}u$ is smooth at $r_h$, $d\rs=dr/f$. The computation there is local and uses only $2\s+f'(r_h)\ne0$. The reflection $t\to-t$ turns it into the statement at $r_c$, with $-\s$ for $\s$; here $-2\s+f'(r_c)\ne0$ since $\re\s>0>f'(r_c)$. So $e^{\s\rs}u$ is smooth at $r_c$. This gives the behaviour at the ends; multiply \eqref{ueq} by $\bar u$ and integrate. For the converse: in $L^2(d\rs)$ the operator of $E$ is $-d^2/d\rs^2+V$ with $V\to0$ exponentially at both ends, so its essential spectrum is $[0,\infty)$ and $E[v]<0$ gives an eigenvalue $-\s^2<0$. (If $v$ does not vanish at the ends, it is cut off at large $|\rs|$, at a cost that tends to $0$.) $W$ is a polynomial with $W'>0$, so all background functions are analytic at the horizons, and by Frobenius' theorem the eigenfunction is $e^{-\s|\rs|}$ times an analytic function there: a growing mode.\end{proof}
 
-\begin{theorem}\label{B} Let $\theta$ be continuous and piecewise smooth on $[r_h,r_c]$. For every $u$ as in Lemma~\ref{L2}
+\setcounter{theorem}{8}
+\begin{theorem}\label{B} Let $\theta$ be continuous and piecewise smooth on $(r_h,r_c)$ with $f\theta$ bounded. For every $u$ as in Lemma~\ref{L2}
 \begin{equation}\label{S}E[u]=\int fr^2g\Bigl|u'+\frac\theta ru\Bigr|^2dr+\int g\,R\,|u|^2dr,\quad R=\Bigl(\frac\g n-f\theta\Bigr)\Bigl(\rho-\frac{2\ta X}H\Bigr)+d\,\theta+f\,(3\theta+r\theta'-\theta^2).\end{equation}
 \emph{(i)} For $\theta=\dfrac{\g m\ta}N$, $N=\g H+nm\ta f$:
 $\displaystyle\quad R=\frac1{N^2}\Bigl[\frac{\g^3}n\,H^2\ta\Bigl(J-\frac{2n}\g\Bigr)+\g m\ta f\,(4\g H+nm\ta f)\Bigr].$\\[3pt]
 \emph{(ii)} For a function $s$, $Z=rf'+s$ and $\theta=\dfrac{2\g\ta X}{nN}$, $N=HZ+2\ta Xf$:
 \begin{equation}\label{gen}R=\frac{2\g\ta XH}{nN^2}\,\mathcal B[s],\qquad \mathcal B[s]=\frac{JHZ^2}{2X}-s^2-d\,s-f\Bigl(rs'+\frac{\ta X}H\,s\Bigr).\end{equation}\end{theorem}
-\begin{proof} Put $B=frg\,\theta$. Then $fr^2g|u'|^2=fr^2g|u'+\frac\theta ru|^2-(B|u|^2)'+(B'-\frac{B\theta}r)|u|^2$, and $B|u|^2$ vanishes at both ends. With $B'=g\,[rf'\theta+f\theta+fr\theta'-f\theta(\rho-2\ta X/H)]$ and \eqref{rel} this is \eqref{S}. For (ii) let $y=HZ/(2\ta X)$, so $1/\theta=\frac n\g(f+y)$. Dividing \eqref{S} by $\frac n\g\theta^2$,
+\begin{proof} Put $B=frg\,\theta$. Then $B$ is bounded and $fr^2g|u'|^2=fr^2g|u'+\frac\theta ru|^2-(B|u|^2)'+(B'-\frac{B\theta}r)|u|^2$, and $B|u|^2$ vanishes at both ends. With $B'=g\,[rf'\theta+f\theta+fr\theta'-f\theta(\rho-2\ta X/H)]$ and \eqref{rel} this is \eqref{S}. For (ii) let $y=HZ/(2\ta X)$, so $1/\theta=\frac n\g(f+y)$. Dividing \eqref{S} by $\frac n\g\theta^2$,
 \begin{gather*}\frac{\g R}{n\theta^2}=(f+y)\,y\Bigl(\rho-\frac{2\ta X}H\Bigr)+rf'(f+y)+f\Bigl[(f+y)-rf'-ry'-\frac\g n\Bigr],\\ ry'=y\Bigl(\rho-1-\frac{\ta X}H\Bigr)+\frac{H\,rZ'}{2\ta X}.\end{gather*}
 The terms with $fy\rho$ cancel. Insert $Z=rf'+s$, $r(rf')'=2rf'-\frac{2\ta X}n$ and $2(H-\g)=n(rf'-2f)$; the right side becomes $\frac H{2\ta X}\,\mathcal B[s]$. This is (ii). For $s=\frac{2H}m-2f$ one has $Z=\frac{2\g X}{nm}$, and (ii) becomes (i).\end{proof}
 For $s=0$ this is the deformation of \cite{C1}, which needs $f'>0$ and so $\Lambda\le0$. Deformation (i) has no sign condition on $f'$, and it is adapted to the place where $X=n$, $H=\g$.
 
-\section{Proof of Theorems \ref{A} and \ref{C}}\label{sAC}
+\section{Proof of Theorems \ref{A} and \ref{one}}\label{sAC}
 \emph{Theorem \ref{A}(c).} If $J\ge2n/\g_0$, then $J\ge2n/\g$ for $\g\ge\g_0$, all other factors in (i) are positive, and $E[u]\ge0$. For $l=2$, $\g=2(n+1)$ and $J\ge\frac n{n+1}$ says that $T^{-1/(n+1)}$ is convex.
 
 \emph{(b)} is the proof of \cite[Theorem 1(b)]{C1}: for $v$ supported where $1/T$ is strictly concave, $\g\,E[v]\to\int\frac rn(1/T)''|v|^2<0$ as $\g\to\infty$.
@@ -159,18 +199,38 @@ For $s=0$ this is the deformation of \cite{C1}, which needs $f'>0$ and so $\Lamb
 \begin{lemma}\label{mon} Let a function $s\ge0$ with $Z=rf'+s>0$ satisfy $\mathcal B[s]\ge0$ for $\g_0$, and let $J\ge0$. Then $\mathcal B[s]\ge0$ for every $\g\ge\g_0$ with the same $s$.\end{lemma}
 \begin{proof} For fixed $s$, $\mathcal B[s]$ depends on $\g$ only through $H$, and $\partial_H\mathcal B=\frac{JZ^2}{2X}+f\,\frac{\ta X}{H^2}\,s\ge0$.\end{proof}
 
-\emph{Theorem \ref{C}.} If $J-2X/H\ge0$ for $\g_0$ on all of $(r_h,r_c)$, then $Q\ge0$ for $\g_0$, and for all larger $\g$, because $H$ increases. Otherwise there is $r_1\in(r_h,r_c]$ with $Q\le0$ on $(r_h,r_1)$ and $Q\ge0$ on $(r_1,r_c)$ for $\g_0$, and $Q$, being analytic, does not vanish on an interval. Let $u_0$ solve \eqref{ueq} with $\s=0$, $\g=\g_0$, regular at $r_h$, $u_0(r_h)=1$. It has no zero in $(r_h,r_c)$: cut off at a zero it would give $E=0$ without being a solution, so $E$ would take negative values and a mode would grow. Put $w=fr^2g$ and $B_0=-wu_0'/u_0$, so
-\begin{equation}\label{ric}B_0'=-Q+B_0^2/w,\qquad B_0(r_h)=0 .\end{equation}
-$B_0$ increases on $(r_h,r_1)$, so $B_0>0$ there. At $r_c$, $wu_0'$ has a limit $v_c$. If $v_c<0$, then $u_0\to-\infty$, since $w$ has a simple zero; this is excluded. If $v_c=0$, $u_0$ is regular at $r_c$ and $B_0(r_c)=0$. If $v_c>0$, $B_0<0$ near $r_c$. In all remaining cases $r_1<r_c$, $B_0$ has a first zero $r_2\in(r_1,r_c]$, and $Q\ge0$ on $(r_2,r_c)$.
+\begin{lemma}\label{onel} Assume \emph{(H1)}, \emph{(H2)} and $J\ge0$ on $(r_h,r_c)$. Let $\g_0>n$ be an eigenvalue for which no scalar mode grows, and let one of the following hold:
+\begin{enumerate}\setlength{\itemsep}{0pt}
+\item[(a)] $J\le8n/\g_0$ and $\ta(J-2)\le2$ wherever $X>n$;
+\item[(b)] $J-2X/H$, taken at $\g_0$, changes its sign at most once on $(r_h,r_c)$, from $-$ to $+$.
+\end{enumerate}
+Then no scalar mode with $\g\ge\g_0$ grows.\end{lemma}
+Part (b) is Theorem~2 of version 1.0.
 
-On $(r_h,r_2)$ let $\theta_0=rB_0/w>0$ and $q=1-nf\theta_0/\g_0$. Equation \eqref{ric}, that is $R=0$, reads
-\[1-q\Bigl(1+\frac{rg'}g\Bigr)-rq'-\frac{\g_0(1-q)^2}{nf}=0 .\]
-Where $q=0$, $rq'=1-\frac{\g_0}{nf}<0$, because $f<1$ and $\g_0>n$; so $q$ cannot return from $0$ to positive values. But $q=1$ at $r_2$, because $f\theta_0=B_0/(rg)$ vanishes there. Hence $q>0$ on $(r_h,r_2)$, and
-$Z=\frac{2\ta X\g_0q}{nH\theta_0}$ is positive and finite. With $s=Z-rf'$ we have $\theta_0$ in the form (ii) of Theorem~\ref{B} and $\mathcal B[s]=0$.
+\emph{Theorem~\ref{one} from Lemma~\ref{onel}.} If $T$ or $1/T$ is not convex, a tensor or a scalar mode of large $l$ grows, by Theorem~\ref{A}(a),(b). Let both be convex, that is $0\le J\le2$. Vector and tensor modes do not grow, by Theorem~\ref{A}(a). For $l=2$, $\g_0=2(n+1)$ and $8n/\g_0=4n/(n+1)\ge3$, so (a) holds and Lemma~\ref{onel} applies.\hfill$\square$
 
-We claim $s\ge0$. By \eqref{rel} $r(rf')'=-\frac{2\ta X}n<0$ where $f'=0$, so $f'$ has one zero $r_m$ and is negative beyond it; there $s>0$. On the part of $(r_h,r_m]$ before $r_2$ let $\theta_*$ be (ii) with $s=0$; it is positive and finite, and $R\ge0$ by $J\ge0$. So $B_*=w\theta_*/r$ satisfies $B_*'\ge-Q+B_*^2/w$, $B_*(r_h)=0$, and $D=B_*-B_0$ satisfies $D'\ge D\,(\theta_*+\theta_0)/r$. Hence $D\ge0$, $\theta_0\le\theta_*$, and since $\theta$ in (ii) decreases when $Z$ increases, $Z\ge rf'$.
+\begin{proof}[Proof of Lemma~\ref{onel}] Let $u_0$ solve \eqref{ueq} with $\s=0$, $\g=\g_0$, regular at $r_h$, $u_0(r_h)=1$. It has no zero in $(r_h,r_c)$: cut off at a zero it would give $E=0$ without being a solution, so $E$ would take negative values and a mode would grow. Let $g_0$, $H_0$ be $g$, $H$ for $\g_0$. At $r_c$ the function $fr^2g_0u_0'$ has a limit $v_c$, and $v_c\ge0$, since for $v_c<0$ we would have $u_0\to-\infty$ ($f$ has a simple zero). Put $\theta_0=-ru_0'/u_0$. Then $R=0$ for $(\g_0,\theta_0)$, and $f\theta_0=-fru_0'/u_0\to0$ at $r_h$ and at $r_c$: if $v_c=0$, $u_0$ is regular and positive at $r_c$; if $v_c>0$, $u_0\to\infty$. (Conversely, if $u_0$ has no zero, then Theorem~\ref{B} with $\theta_0$ gives $E\ge0$ for $\g_0$. This is the statement on $l=2$ after Theorem~\ref{one}.)
 
-Now let $\g>\g_0$. On $(r_h,r_2)$ take $\theta$ of (ii) with the same $s$ and the new $\g$; by Lemma~\ref{mon} $R\ge0$. On $(r_2,r_c)$ take $\theta=0$; there $gR=Q\ge0$. If $r_2<r_c$, then $Z\to\infty$ and $\theta\to0$ at $r_2$, so $\theta$ is continuous. Theorem~\ref{B} gives $E\ge0$.\hfill$\square$
+Let $\g>\g_0$, so $H=H_0+\g-\g_0$, and
+\begin{equation}\label{thone}\theta=\frac{\g H_0\theta_0}{\g_0H-n(\g-\g_0)f\max(\theta_0,0)} .\end{equation}
+\emph{1. $\theta$ is admissible.} Let $q=1-nf\theta_0/\g_0$. Where $q=0$, $R=0$ gives $rq'=1-\frac{\g_0}{nf}<0$, because $f<1$ and $\g_0>n$. So if $q\le0$ somewhere, $q<0$ from there to $r_c$, against $f\theta_0\to0$. Hence $q>0$, the denominator in \eqref{thone} is at least $\g_0H_0$, $\theta/\theta_0$ is bounded, and $\theta$ is continuous and piecewise smooth on $(r_h,r_c)$ with $f\theta\to0$ at both ends. So \eqref{S} holds, and it remains to show $R\ge0$ for $(\g,\theta)$.
+
+\emph{2. Where $\theta_0>0$.} Put $Z=\frac{2\ta X\g_0q}{nH_0\theta_0}>0$ and $s=Z-rf'$. Then $\theta_0$ is the function (ii) of Theorem~\ref{B} for $\g_0$ and this $s$, so $\mathcal B[s]=0$ for $\g_0$; and \eqref{thone} is the function (ii) for $\g$ and the same $s$. We claim $s\ge0$. By \eqref{rel} $r(rf')'=-\frac{2\ta X}n<0$ where $f'=0$, so $f'>0$ on an interval $(r_h,\bar r)$ and $f'<0$ beyond it. Where $f'\le0$ the claim is clear. In a component of $\{\theta_0>0\}$ with left end $r_1<\bar r$ compare, up to $\bar r$, with $\theta_*$, the function (ii) for $\g_0$ and $s=0$, for which $R\ge0$ because $J\ge0$: $B_0=frg_0\theta_0$ and $B_*=frg_0\theta_*$ satisfy $(B_*-B_0)'\ge(B_*-B_0)(\theta_*+\theta_0)/r$ and $B_*\ge0=B_0$ at $r_1$. So $\theta_0\le\theta_*$, that is $Z\ge rf'$. Now Lemma~\ref{mon} gives $\mathcal B[s]\ge0$ for $\g$, and $R\ge0$.
+
+\emph{3. Where $\theta_0\le0$, in case (a).} Here $\theta=\g\beta/H$ with $\beta=H_0\theta_0/\g_0\le0$, which does not contain $\g$. By \eqref{rel}, $r(1/H)'=\ta X/H^2$, and with $\g=H-(X-n)$
+\[\frac H\g R=\Bigl[-\frac{2\ta X}n-f\beta\rho+d\beta+f(3\beta+r\beta'-\beta^2)\Bigr]+\frac{\rho H}n+\frac fH\bigl(3\ta X\beta+(X-n)\beta^2\bigr).\]
+The bracket does not contain $\g$, and for $\g=\g_0$ the left side is $0$. Subtracting,
+\begin{equation}\label{incr}\frac H\g R=(\g-\g_0)\Bigl\{\frac{\ta J}n+\frac{f|\beta|}{HH_0}\bigl(3\ta X-(X-n)|\beta|\bigr)\Bigr\}.\end{equation}
+This is non-negative where $X\le n$, and also where $X>n$ if there $\eta:=-\theta_0=ru_0'/u_0\le\eta_*:=\dfrac{3\g_0\ta X}{H_0(X-n)}$.
+
+\emph{4. $\eta<\eta_*$ where $X>n$.} Since $X$ decreases, $X>n$ is an interval with left end $r_h$. $R=0$ for $(\g_0,\theta_0)$ and \eqref{rel} give
+\[fr\eta'=\frac{\g_0}n\Bigl(\rho-\frac{2\ta X}{H_0}\Bigr)-d\eta+f\eta\Bigl(\rho-\frac{2\ta X}{H_0}-3-\eta\Bigr),\qquad \frac{r\eta_*'}{\eta_*}=1-\rho+\frac{\ta X}{H_0}+\frac{\ta X}{X-n} .\]
+With $\frac{\g_0}{H_0(X-n)}=\frac1{X-n}-\frac1{H_0}$ this yields, at a point where $\eta=\eta_*$,
+\[fr(\eta-\eta_*)'=\frac{\g_0\ta}n\Bigl(J-\frac{8X}{H_0}\Bigr)-f\eta_*\Bigl[4+2\ta\Bigl(\frac{2X}{X-n}-J\Bigr)\Bigr].\]
+For $X>n$ we have $X/H_0>n/\g_0$, so the first term is negative; and $2\ta(\frac{2X}{X-n}-J)>-2\ta(J-2)\ge-4$, so the second is negative too. At $r_h$ the equation for $\eta$ gives $d\,(\eta-\eta_*)=\frac{\g_0\ta}n(J-\frac{8X}{H_0})<0$. So $\eta-\eta_*$ starts negative and cannot reach $0$. Hence $R\ge0$ on $(r_h,r_c)$, $E[u]\ge0$, and by Lemma~\ref{L2} no mode with $\g$ grows.
+
+\emph{5. Case (b).} If $J-2X/H\ge0$ for $\g_0$ on all of $(r_h,r_c)$, then $Q\ge0$ for $\g_0$, and for all larger $\g$, because $H$ increases. Otherwise there is $r_1\in(r_h,r_c]$ with $Q\le0$ on $(r_h,r_1)$ and $Q\ge0$ on $(r_1,r_c)$ for $\g_0$, and $Q$, being analytic, does not vanish on an interval. With $w=fr^2g_0$, $R=0$ for $(\g_0,\theta_0)$ is $B_0'=-Q+B_0^2/w$, $B_0(r_h)=0$; so $B_0>0$ on $(r_h,r_1)$. Let $r_2$ be the first zero of $B_0$ after $r_1$, or $r_2=r_c$ if there is none. On $(r_h,r_2)$ take $\theta$ of \eqref{thone}; by steps 1 and 2, $R\ge0$. On $(r_2,r_c)$ take $\theta=0$; there $gR=Q\ge0$ for $\g$. $\theta$ is continuous, and Theorem~\ref{B} gives $E\ge0$.\end{proof}
+The idea to build a deformation from a static solution is that of Kimura and Tanaka \cite{KT,KT2}; here the solution for one $l$ gives deformations for all larger $l$. In \eqref{thone} two things are kept fixed when $\g$ grows: $s$ where $u_0$ decreases, and $H\theta/\g$ where it increases.
 
 \section{Proof of Theorem \ref{D}}\label{sD}
 At $r_0$ we have $f=f'=0$, so $X=n$, $H=\g$, and by \eqref{rel} $f''=\frac{2X'}{nr}=-2\ta_0/r_0^2$. Let $\varepsilon=r_c-r_h$. Then $f=k_0(r-r_h)(r_c-r)(1+O(\varepsilon))$ with $k_0=\ta_0/r_0^2$, and $\ka=\frac12k_0\varepsilon(1+O(\varepsilon))$. The potential of $\Psi=u/h$, $h=1/(r\sqrt g)$, is
@@ -200,13 +260,17 @@ This depends only on the values of $t$, $f$, $X$ at one point. Since $\mu/T$ can
 \emph{$X\le4.2$:} $Z=\frac{21}{40}X$ and $JZ-2cX=\frac{21}{40}X(J-\frac{10}{21})$. If this is negative, then $t>2.12$, by \eqref{loc} $f>1-\frac{4.2}{2.5\cdot2.12}>0.2$, and $JZ-2cX\ge-\frac X{256}$; so $\mathcal B\ge Z(4f-\frac H{512})>0$.
 \emph{$4.2\le X\le5.3$:} \eqref{B7} is bounded below on the set \eqref{loc}, minimised over $f$ in closed form, by interval arithmetic in $(t,X)$ (program \texttt{check\_d7\_l3.py}, 15487 boxes). So $\mathcal B>0$, $N=HZ+2\ta Xf>0$, and $E\ge0$.
 
-\emph{(c)} Tensor modes for $n=4$: $M=6-t^2$. For the statements on $l=2$ we verify the hypothesis of Theorem~\ref{C}. Where $J=\frac{2X}H$, by \eqref{rel} and \eqref{gb}
+\emph{(c)} $n=3$: $J=\frac{3(1-t)}{2-t}$ and $0<t<2$, so $T$ is always convex, and $1/T$ is convex if and only if $t(r_h)\le1$, that is $y_h\le\frac12$. Use Theorem~\ref{one}. $n=4$: $J=\frac{3(2-t)^2}{(3-t)^2}\ge0$, so $1/T$ is always convex, and $M=6-t^2$, so $T$ is convex if and only if $t(r_h)\le\sqrt6$, that is $y_h\le\frac{2\sqrt6}5$; this decides the tensor modes. For the scalar modes, $0<t<\frac52$ gives $J<3<\frac{16}5$ and $\ta(J-2)=\frac{t^2-6}{3-t}<\frac12$, so Lemma~\ref{onel}(a) applies with $\g_0=10$, for every $y_h$.
+
+For the last sentence of (c) we verify condition (b) of Lemma~\ref{onel} for every $\g_0$. Where $J=\frac{2X}H$, by \eqref{rel} and \eqref{gb}
 \[r\Bigl(J-\frac{2X}H\Bigr)'=r\frac{dJ}{dr}+\ta J\Bigl(1-\frac J2\Bigr)=\frac1{\ta^3}\Bigl[t(n+1-2t)\bigl(n(n-1)-3(n-2)t\bigr)+\tfrac12\bigl(n(n-1)-3nt+3t^2\bigr)M\Bigr].\]
-There $J<2$, so $M>0$. For $n=4$, $0<t<t_*=2$, and for $n=3$, $0<t<1$, all factors are positive; so the sign changes at most once, from $-$ to $+$. $t(r_h)\le2$ is $y_h\le\frac45$, and $t(r_h)\le1$ is $y_h\le\frac12$. For $n=3$, $1/T$ is convex if and only if $t\le1$, and $T$ is convex for $t<2$.
+There $J<2$, so $M>0$. For $n=4$, $0<t<t_*=2$, and for $n=3$, $0<t<1$, all factors are positive; so the sign changes at most once, from $-$ to $+$. $t(r_h)\le2$ is $y_h\le\frac45$, and $t(r_h)\le1$ is $y_h\le\frac12$.
 
 \emph{(d)} $J$ decreases on $[0,t_*]$ from $\frac n{n-1}$, and $J=\frac n{n+1}$ is $2n(n-1)-n(n+5)t+(2n+3)t^2=0$, with smaller root $t_c$. At $t=2$ the polynomial is $4(3-n)\le0$, so $t_c\le2$ (for $n=3$, $t_c=\frac23$), and $M>0$ for $0\le t<2$. Use Theorem~\ref{A}(c).
 
-\emph{(e)} $f=f'=0$ gives $\la r_0^2=\frac{n-1+(n-3)a}{n+1}$ and $t_0=\frac{4a}{1+2a}<2$. By (d), $J_0<\frac n{n+1}$ if and only if $t_0>t_c$ (for $n=3$ the second root is $t=2$), that is $a>a_c$. Use Theorem~\ref{D}.\hfill$\square$
+\emph{(e)} $f=f'=0$ gives $\la r_0^2=\frac{n-1+(n-3)a}{n+1}$ and $t_0=\frac{4a}{1+2a}<2$. By (d), $J_0<\frac n{n+1}$ if and only if $t_0>t_c$ (for $n=3$ the second root is $t=2$), that is $a>a_c$. Use Theorem~\ref{D}.
+
+\emph{(f)} In the limit of (e), $t\to t_0=\frac{4a}{1+2a}$ on $[r_h,r_c]$. $J_0$ is positive and tends to $0$ when $a\to\infty$, $t_0\uparrow2$ ($n=4$), or when $a\uparrow\frac12$, $t_0\uparrow1$ ($n=3$). Take $a$ with $J_0<2n/\g$ for $l=L$, and so for all smaller $l$, and use Theorem~\ref{D}; near the limit $0<J<2$, so $T$ and $1/T$ are convex.\hfill$\square$
 
 \section{Charged holes}\label{sch}
 \subsection{Theorem \ref{F}}
@@ -238,6 +302,26 @@ $P$ is $16a-8$ for $n=3$, $-6-24a^2$ for $n=4$, $8(1-2a)(1+3a)$ for $n=5$, $8(5+
 \subsection{Theorem \ref{X}}
 Exactly: $f(1)=f'(1)=0$, $\ta=\frac{68}9$, $\rho=\frac{121}{51}$, $k=\frac{202}9$, and for $l=2$, $\g=12$, $m=7$, $\det(U+\frac k4)=-\frac{4788019}{3060}<0$. So the smaller eigenvalue is below $-\frac k4$; it is about $-1.02\,k$. Use Theorem~\ref{F}(a). For $r\ge1$ the inequalities $W'>0$, $\ta>0$, $0<\rho<2\ta$ and $f>0$ were proved by interval arithmetic in $z=r^{-2}\in[0,1]$ (\texttt{check\_counterexample.py}, 252 boxes).\hfill$\square$
 
+\subsection{Theorem \ref{crit}}
+We write a dot for $r\,d/dr$. With charge the relations \eqref{rel} are $\dot f=2f+\frac2n(X-n)$, $\dot X=\dot H=-\ta X+\xi$, $\dot\ta=\ta(1-\rho+\ta)$, and $\dot\xi=-(n-1+\ta)\xi$. At the black hole horizon $X=n+\frac n2rf'\ge n$, and $(n+1)\mu-2nQ^2r^{1-n}$ increases, so $X>0$ and $H>m>0$ on $I$. Let $\Psi$, $\zeta$ be the master functions of \cite[(70)--(72)]{Tak}, $V$ the potential, $e^2=n(n-1)Q^2$, $P=\ta/(TH^2)$, and
+\[u=\frac{HT}{r\sqrt{T'}}\,\Psi,\quad \Phi=u+\sqrt{\frac mn}\,\frac{HT}e\,r^{\frac{n-2}2}\zeta,\quad y=\Phi-u,\quad a=\dot u-\frac{\xi\Phi}H,\quad b=\dot\Phi-\frac{m\ta+\xi}H\,\Phi-a .\]
+For smooth $(\Psi,\zeta)$ with compact support in $I$ the energy $\int\bigl(|\partial_{\rs}(\Psi,\zeta)|^2+\langle(\Psi,\zeta),V(\Psi,\zeta)\rangle\bigr)d\rs$ is $\int P\,\mathcal D\,\frac{dr}r$ with
+\begin{equation}\label{den}\mathcal D=fa^2+\frac{2\g}n\,ua+\frac\g n\,u^2+\frac{f\xi}{m\ta}\,b^2+\frac{\g\xi}{m\ta}\Bigl(1+\frac{2\xi}{nH}\Bigr)y^2-\frac{2\g\xi}{nH}\,uy .\end{equation}
+The two integrands differ by a total derivative. To see this put $\hat y=y/H$, $h_1=\frac{r\sqrt{T'}}{HT}$, $h_2=\sqrt{\frac nm}\,\frac eT\,r^{\frac{2-n}2}$, so that $\Psi=h_1u$, $\zeta=h_2\hat y$, and let $\ell_1=h_1'/h_1$, $\ell_2=-\frac{n-2}{2r}$. The diagonal entries of \cite[(72)]{Tak} contain $f^2(\ell_i^2+\ell_i')+ff'\ell_i$, and
+\[f\Psi'^2+\bigl(f(\ell_1^2+\ell_1')+f'\ell_1\bigr)\Psi^2=fh_1^2u'^2+(f\ell_1\Psi^2)',\]
+in the same way for $\zeta$, with $h_2(\hat y'-\frac{T'}T\hat y)$ for $h_1u'$. With $F=\dot f+f(2-n-\rho-\frac{2\dot H}H)$ and $G=f(2n-2+2\ta+\frac{2\dot H}H)-\dot f$ the energy density is therefore, up to the derivative of $f(\ell_1\Psi^2+\ell_2\zeta^2)$, $\frac{dr}r$ times
+\begin{align*}fP\,\dot u^2&+\frac{f\xi}{mT}(\dot{\hat y}-\ta\hat y)^2+P\Bigl[\frac\g n\Bigl(\rho-\frac{2\ta X}H\Bigr)+\frac{\xi F}H\Bigr]u^2\\&+\frac\xi{mT}\Bigl[\g+\frac{2\g\xi}{nH}+\frac{\xi G}H\Bigr]\hat y^2+2P\xi\Bigl(F-\frac{2\g}n\Bigr)u\hat y .\end{align*}
+By the relations above and $H=m+X$ this is $P\,\mathcal D$ plus $r\frac d{dr}$ of $-\frac\g nPu^2+\frac{fP\xi}H(u^2+2uy)-\frac{f\xi^2}{mTH^3}\,y^2$. (The program \texttt{check\_charged\_criterion.py} tests the first step at random data and confirms the second by computer algebra with $n$ symbolic.)
+
+Now $\dot u=a+\frac\xi H(u+y)$, $\dot y=b+\frac{m\ta}H(u+y)$ and $\dot P/P=1-\rho+\frac2H(\ta X-\xi)$. With $A=f\theta-\frac\g n$ and $C=\frac{f\xi\varphi}{m\ta}$ this gives
+\begin{align*}\frac1P\,r\frac{d}{dr}(PAu^2)&=\Bigl[r(f\theta)'+A\Bigl(1-\rho+\frac{2\ta X}H\Bigr)\Bigr]u^2+2A\,ua+\frac{2A\xi}H\,uy,\\
+\frac1P\,r\frac{d}{dr}(PCy^2)&=\frac\xi{m\ta}\Bigl[r(f\varphi)'-(n-1)f\varphi-\frac{2\xi}Hf\varphi\Bigr]y^2+2C\,yb+\frac{2f\xi\varphi}H\,uy .\end{align*}
+These have integral $0$ against $P\,dr/r$. Add them to \eqref{den} and complete the squares:
+\[f(a+\theta u)^2+\frac{f\xi}{m\ta}(b+\varphi y)^2+R\,u^2+\frac{2\xi}H\Bigl(f\theta+f\varphi-\frac{2\g}n\Bigr)uy+\frac\xi{m\ta}R_1\,y^2 .\]
+By \eqref{crit1} the last three terms are a non-negative quadratic form in $(u,y)$. So Takahashi's operator is non-negative on smooth functions with compact support in $I$, and so is its Friedrichs extension: it has no eigenvalue $-\s^2<0$. (At an anti-de~Sitter end this extension is the meaning of ``no growing mode'' in Theorem~\ref{crit}; other boundary conditions are not treated.)
+
+For $\varphi=0$, $R_1=\g\,\frac{nH+2\xi}{nH}$. With $\frac\g n=\theta\bigl(f+\frac{HZ}{2\ta X}\bigr)$ one has $\frac{2\g}n-f\theta=\theta\bigl(f+\frac{HZ}{\ta X}\bigr)$, and $R=\frac{n\theta^2H}{2\g\ta X}$ times the left side of \eqref{crit2}, as in the proof of Theorem~\ref{B}(ii). Inserted in \eqref{crit1} this is \eqref{crit2}. Finally, at a double zero of $f$, in the notation of Theorem~\ref{F}, $\theta=\varphi=rf'/(4f)$ gives $f\theta\to0$, $r(f\theta)'\to\frac k2$, $f\theta^2\to\frac k4$; so $R$ and $R_1$ tend to the diagonal entries of $U+\frac k4$, and the right side of \eqref{crit1} to $w^2$.\hfill$\square$
+
 \section{Two-sided bounds for $r_h/r_c<1$}\label{num}
 Let $\g=2(n+1)$ and let $u$ be a positive polynomial on $[r_h,r_c]$. Put $\theta=-ru'/u$ and
 \[\operatorname{Res}=\frac\g n\Bigl(\rho-\frac{2\ta X}H\Bigr)u-\Bigl[\Bigl(rf'+f\bigl(2-\rho+\tfrac{2\ta X}H\bigr)\Bigr)ru'+fr^2u''\Bigr]=\frac{Qu-(fr^2gu')'}g .\]
@@ -246,10 +330,31 @@ For $u$ we take the lowest eigenfunction, computed in floating point; then $\ope
 
 \emph{Floating point only.} In $D=7,8,9,10$ no $l=2$ mode grows for any $\al>0$ if $r_h/r_c$ is below about $0.507$, $0.594$, $0.646$, $0.683$. Formula \eqref{rate} was compared with the growth rate computed for $r_c/r_h-1=0.03$, $0.003$, $0.0003$ in eight cases with $D=5$ to $10$; the difference decreases in proportion to $r_c/r_h-1$.
 
+\section{Proof of Theorem \ref{ser}}\label{sser}
+\emph{1. All holes.} Use units with $r_m=1$; let $x=\ln r$, $z=x/\delta\in[-1,1]$, $t_m=t(r_m)$, and a dot is $d/dx$. Put $v=4\al\mu r^{-n-1}/(1+4\al\la)$. Then $(1+2\al\psi)^2=(1+4\al\la)(1+v)$ and $t=\frac{n+1}2\frac v{1+v}$, so $v=v_me^{-(n+1)x}$ with $v_m=\frac{2t_m}{n+1-2t_m}$. Let $S(x)=\sqrt{(1+v)/(1+v_m)}$, $K=W'(\psi(r_m))/(4\al)$ and $k_m=1/(4\al)$. Then
+\[f=1-2e^{2x}(KS-k_m),\qquad X=n\,t\,Ke^{2x}S,\]
+and $f(\pm\delta)=0$ gives
+\begin{equation}\label{hol}K=\frac{\sinh2\delta}{S(-\delta)-S(\delta)},\qquad k_m=KS(\delta)-\tfrac12e^{-2\delta}.\end{equation}
+So up to scale a hole is given by $(\delta,t_m)$. Since $\dot S(0)=-t_m$, these functions are analytic at $\delta=0$, with $K\to1/t_m$. They are even in $\delta$. Hence $f$, for fixed $x$, is even in $\delta$, and $f=(\delta^2-x^2)F$ with $F$ analytic, $F=\ta$ at $\delta=x=0$.
+
+\emph{2. The lowest eigenvalue.} Let $\g=2(n+1)$ and $s=\frac\g n\bigl(\rho-\frac{2\ta X}H\bigr)$, and normalise $rg=1$ at $x=0$. By \eqref{E}
+\[E[u]=\delta\int_{-1}^1 rg\,\Bigl[(1-z^2)F\,|\partial_zu|^2+s\,|u|^2\Bigr]dz .\]
+On $L^2(-1,1)$ these forms have the domain $\{u:\sqrt{1-z^2}\,\partial_zu\in L^2\}$ for all small $\delta$, and their coefficients are analytic in $(\delta,t_m)$. In each of the two parameters this is a holomorphic family of type (B) \cite[Chapter VII, \S4]{Ka}, so a simple isolated eigenvalue is analytic in each of them, and by Hartogs' theorem in both together. At $\delta=0$ it belongs to $\ta$ times Legendre's operator plus the constant $\frac{\g\ta}n(J-\frac{2n}\g)$ at $t=t_m$; the eigenvalues are simple, and for $t_m=t_c$ the lowest one is $0$. So the lowest eigenvalue $\omega(\delta,t_m)$ is analytic near $(0,t_c)$, and $\partial_{t_m}\omega(0,t_c)=\frac{\g\ta}nJ'(t_c)<0$, because $J$ decreases on $[0,t_*]$ and $t_c<t_*$. The reflection $z\to-z$ shows that $\omega$ is even in $\delta$. By the implicit function theorem $\omega=0$ near $(0,t_c)$ is the graph of an even analytic function $t_m=\hat t(\delta)$. So there are $c>0$ and $\delta_1>0$ such that for $|t_m-t_c|<c$, $0<\delta<\delta_1$: if $t_m>\hat t$, then $\omega<0$ and an $l=2$ mode grows (Lemma~\ref{L2}; polynomials are dense in the form domain); if $t_m\le\hat t$, then $\omega\ge0$, none with $l=2$ grows, and since $0<J<2$ on $[r_h,r_c]$ there, Theorem~\ref{one} excludes all others.
+
+\emph{3. The other holes.} Let $\delta$ be small and $|t_m-t_c|\ge c$. We have $|\dot t|=t(n+1-2t)\le(n+1)^2/8$. If $t_m\le t_c-c$, then $t(r_h)\le t_c$, and Theorem~\ref{G}(d) excludes growth. Let $t_m\ge t_c+c$. We show $\rho-\frac{2\ta X}H<0$ on $[r_h,r_c]$; then $E[1]<0$ and $l=2$ grows. $X=n$ somewhere, and $|\dot X|=\ta X\le(n-1)X$, so $\frac{2X}H=\frac n{n+1}+O(\delta)$ uniformly, and $f=O(\delta)$. With $p(t)=2n(n-1)-n(n+5)t+(2n+3)t^2$,
+\[\ta\Bigl(J-\frac n{n+1}\Bigr)=\frac{p(t)}{(n+1)\,\ta} .\]
+For $n=3$ this is $-\frac94(t-\frac23)$, and $t\ge\frac23+\frac c2$ for small $\delta$. For $n\ge4$, where $X=n$ we have $t=1/(Ke^{2x}S)\le2/(1-f)$, so $t\le2+O(\delta)$ on $[r_h,r_c]$; there $\ta\ge\frac12$, and $p$ is convex with $p(t_c)=0$ and $p(2)=4(3-n)<0$, so $p$ is less than a negative constant on $[t_c+\frac c2,2+O(\delta)]$. In both cases the correction $O(\delta)$ is small in comparison. All constants depend only on $n$.
+
+\emph{4. The coefficient.} Let $s_1$, $s_2$ be $\dot s$, $\ddot s$ at $\delta=x=0$, $t_m=t_c$; there $f=0$, $X=n$, $H=\g$, $J=\frac n{n+1}$, $\rho=\ta J$, $m=n+2$, and the dots are computed with \eqref{rel} and \eqref{gb}. For $t_m=t_c+b\delta^2$ we have $s=\delta zs_1+\delta^2(\chi+\frac12z^2s_2)+O(\delta^3)$ and $rg=1+\delta z+O(\delta^2)$, because $r(rg)'/(rg)=1-\rho+\frac{2\ta X}H=1$. The solution with $\omega=0$ is $u=1-\frac{s_1}{2\ta}\delta z+O(\delta^2)$, and $\int_{-1}^1rg\,s\,u\,dz=0$. In order $\delta^2$: $2\chi+\frac13s_2+\frac23s_1-\frac1{3\ta}s_1^2=0$. On the other hand $f(\pm\delta)=0$, $\dot f=2f+\frac2n(X-n)$ and $\dot X=-\ta X$ give $X(r_m)=n-\frac n6\ta(\rho+3)\delta^2+O(\delta^4)$, so $\chi=\frac{\g\ta}nJ'(t_c)\,b+\frac{m\ta^2(\rho+3)}{3\g}$. Hence
+\begin{equation}\label{bform}b=\frac n{\g\ta J'(t_c)}\Bigl[\frac{s_1^2}{6\ta}-\frac{s_1}3-\frac{s_2}6-\frac{m\ta^2(\rho+3)}{3\g}\Bigr].\end{equation}
+In $D=5$: $\ta=\frac43$, $\rho=1$, $s_1=\frac{116}9$, $s_2=-\frac{164}{27}$, $J'=-\frac{27}{16}$, the bracket is $16$ and $b=-\frac83$. In $D=10$, $b=\frac{87973}{61731}$.\hfill$\square$
+
+The program \texttt{check\_threshold\_series.py} evaluates \eqref{bform} for $D=5$ to $11$ and compares $t_c$ and $b$ with thresholds computed in floating point for $\delta=0.015$ to $0.075$.
+
 \section*{Programs}
 The folder \texttt{programs} of the repository
 \begin{center}\url{https://github.com/arhancanli/quantavane-lovelock-de-sitter-stability}\end{center}
-contains the programs named in the text, and checks of Theorem~\ref{B}, starting from the printed potential of \cite{TS3}, with exact fractions on random backgrounds. The results that use a computer are: Theorem~\ref{G}(b) for $D=7$, $l=3$ and Theorem~\ref{X} (interval arithmetic), Theorem~\ref{GC}(a) (computer algebra), and the table in Section~\ref{comp} (interval arithmetic). All other proofs are on paper. The checks contain controls, changed statements that must be rejected, except \texttt{check\_extremal.py}, which is an exact computation.
+contains the programs named in the text; checks of Theorem~\ref{B}, starting from the printed potential of \cite{TS3}, with exact fractions on random backgrounds; a check of the formulas in the proof of Lemma~\ref{onel} with exact fractions at random values (\texttt{check\_l2\_decides.py}); and floating-point illustrations. The results that use a computer are: Theorem~\ref{G}(b) for $D=7$, $l=3$ and Theorem~\ref{X} (interval arithmetic), Theorem~\ref{GC}(a) (computer algebra), and the table in Section~\ref{comp} (interval arithmetic). All other proofs are on paper; Theorems~\ref{one}, \ref{ser} and~\ref{crit} use no computer. The checks contain controls, changed statements that must be rejected, except \texttt{check\_extremal.py}, which is an exact computation.
 
 \section*{Statement on the use of artificial intelligence, and status}
 AI tools were used for assistance in all parts of this work: finding and writing the proofs, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant.
@@ -258,15 +363,22 @@ AI tools were used for assistance in all parts of this work: finding and writing
 \bibitem{BDG} M.~Beroiz, G.~Dotti, R.~J.~Gleiser, Gravitational instability of static spherically symmetric Einstein--Gauss--Bonnet black holes in five and six dimensions, Phys.\ Rev.\ D 76 (2007) 024012, arXiv:hep-th/0703074.
 \bibitem{CLS} R.-G.~Cai, L.~Li, H.-T.~Sun, Instability in charged Gauss--Bonnet--de~Sitter black holes, Phys.\ Rev.\ D 105 (2022) 064032, arXiv:2109.06425.
 \bibitem{C1} A.~Canli, The large-multipole test is exact for static Lovelock black holes with non-positive cosmological constant, preprint, December 2026, \url{https://github.com/arhancanli/quantavane-lovelock-stability-test}.
+\bibitem{C2} A.~Canli, Charged static black holes with a cosmological constant: exactly one critical charge in every dimension $D\ge7$, preprint, version 3.0, December 2026, \url{https://github.com/arhancanli/quantavane-charged-black-hole-stability}.
 \bibitem{CaL} V.~Cardoso, J.~P.~S.~Lemos, Quasinormal modes of the near extremal Schwarzschild--de~Sitter black hole, Phys.\ Rev.\ D 67 (2003) 084020, arXiv:gr-qc/0301078.
 \bibitem{CLM} V.~Cardoso, M.~Lemos, M.~Marques, On the instability of Reissner--Nordstr\"om black holes in de~Sitter backgrounds, Phys.\ Rev.\ D 80 (2009) 127502, arXiv:1001.0019.
 \bibitem{CL} B.~Chen, P.-C.~Li, Static Gauss--Bonnet black holes at large $D$, JHEP 05 (2017) 025, arXiv:1703.06381.
+\bibitem{Coa} D.~Coates, Ultracold Kerr--Newman--de~Sitter scalar perturbations and static axial Einstein--Maxwell modes: triple-root Bessel throats and Nariai exceptional-point suppression, Zenodo, June 2026, doi:10.5281/zenodo.20945927; see also doi:10.5281/zenodo.20941368 and doi:10.5281/zenodo.21198995.
 \bibitem{CKZ} M.~A.~Cuyubamba, R.~A.~Konoplya, A.~Zhidenko, Quasinormal modes and a new instability of Einstein--Gauss--Bonnet black holes in the de~Sitter world, Phys.\ Rev.\ D 93 (2016) 104053, arXiv:1604.03604.
 \bibitem{DS} O.~J.~C.~Dias, J.~E.~Santos, Origin of the Reissner--Nordstr\"om--de~Sitter instability, Phys.\ Rev.\ D 102 (2020) 124039, arXiv:2005.03673.
 \bibitem{DG} G.~Dotti, R.~J.~Gleiser, Gravitational instability of Einstein--Gauss--Bonnet black holes under tensor mode perturbations, Class.\ Quant.\ Grav.\ 22 (2005) L1, arXiv:gr-qc/0409005.
 \bibitem{DR} M.~Durkee, H.~S.~Reall, Perturbations of near-horizon geometries and instabilities of Myers--Perry black holes, Phys.\ Rev.\ D 83 (2011) 104044, arXiv:1012.4805.
 \bibitem{GD} R.~J.~Gleiser, G.~Dotti, Linear stability of Einstein--Gauss--Bonnet static spacetimes. Part II: vector and scalar perturbations, Phys.\ Rev.\ D 72 (2005) 124002, arXiv:gr-qc/0510069.
 \bibitem{HI} S.~Hollands, A.~Ishibashi, Instabilities of extremal rotating black holes in higher dimensions, Commun.\ Math.\ Phys.\ 339 (2015) 949, arXiv:1408.0801.
+\bibitem{Ig} A.~D.~Ignatius, Verification package for: Mode stability at the eikonal threshold: critical Einstein--Gauss--Bonnet black holes and the onset of negative spectrum, Zenodo, version 3, 14 December 2026, doi:10.5281/zenodo.25172862.
+\bibitem{Ka} T.~Kato, Perturbation Theory for Linear Operators, 2nd edition, Springer, 1976.
+\bibitem{KT} M.~Kimura, T.~Tanaka, Robustness of the $S$-deformation method for black hole stability analysis, Class.\ Quant.\ Grav.\ 35 (2018) 195008, arXiv:1805.08625.
+\bibitem{KT2} M.~Kimura, T.~Tanaka, Stability analysis of black holes by the $S$-deformation method for coupled systems, Class.\ Quant.\ Grav.\ 36 (2019) 055005, arXiv:1809.00795.
+\bibitem{KI} H.~Kodama, A.~Ishibashi, Master equations for perturbations of generalised static black holes with charge in higher dimensions, Prog.\ Theor.\ Phys.\ 111 (2004) 29, arXiv:hep-th/0308128.
 \bibitem{KZ3} R.~A.~Konoplya, A.~Zhidenko, Instability of higher dimensional charged black holes in the de~Sitter world, Phys.\ Rev.\ Lett.\ 103 (2009) 161101, arXiv:0809.2822.
 \bibitem{KZ2} R.~A.~Konoplya, A.~Zhidenko, Eikonal instability of Gauss--Bonnet--(anti-)de~Sitter black holes, Phys.\ Rev.\ D 95 (2017) 104005, arXiv:1701.01652.
 \bibitem{Mol} C.~Molina, Quasinormal modes of $d$-dimensional spherical black holes with near extreme cosmological constant, Phys.\ Rev.\ D 68 (2003) 064007, arXiv:gr-qc/0304053.
@@ -275,5 +387,6 @@ AI tools were used for assistance in all parts of this work: finding and writing
 \bibitem{Tak} T.~Takahashi, Instability of charged Lovelock black holes: vector perturbations and scalar perturbations, Prog.\ Theor.\ Exp.\ Phys.\ 2013 (2013) 013E02, arXiv:1209.2867.
 \bibitem{TS3} T.~Takahashi, J.~Soda, Master equations for gravitational perturbations of static Lovelock black holes in higher dimensions, Prog.\ Theor.\ Phys.\ 124 (2010) 911, arXiv:1008.1385.
 \bibitem{TS4} T.~Takahashi, J.~Soda, Catastrophic instability of small Lovelock black holes, Prog.\ Theor.\ Phys.\ 124 (2010) 711, arXiv:1008.1618.
+\bibitem{Vi} E.~Vitchev, Mode stability of Reissner--Nordstr\"om--Tangherlini black holes in the scalar gravitational sector, for $D=6$--$11$ and every charge up to extremality, preprint, November 2026, doi:10.5281/zenodo.24478146.
 \end{thebibliography}
 \end{document}

@@ -1,5 +1,5 @@
 Programs for "Low multipoles decide: static Lovelock black holes with a positive cosmological constant or with charge"
-(Arhan Canli, Quantavane), version 1.0
+(Arhan Canli, Quantavane), version 2.0
 
 Python 3.9 or newer, no packages, except: check_extremal.py needs sympy, make_certificates.py needs numpy. The C programs need a C compiler.
 Run everything inside this folder. The last line of a check is RESULT ALL CHECKS PASSED; a check that does not pass stops with an error.
@@ -14,6 +14,10 @@ check_counterexample.py      Theorem 8. Exact fractions at the horizon, interval
 check_certificates.py        Section 7. Interval proof of the two-sided bounds in certificates.json (19 pairs). The certificates were found by
                              make_certificates.py in floating point; the proof does not depend on how they were found.
 B. Tests of proofs that are on paper
+check_charged_criterion.py   Theorem 11. Part 1: the printed potential (72) of Takahashi in the variables of the proof, exact at random data.
+                             Part 2: the three identities of the proof, computer algebra with n symbolic.
+check_l2_decides.py          Theorem 2, Lemma 4: the formulas of the proof, exact fractions at random values.
+check_threshold_series.py    Theorem 10: the first two coefficients for D=5 to 11 against thresholds computed in floating point.
 check_identity_ds.py         Theorem 9 (i), from the potential (6.19) of Takahashi and Soda, W of degree 1 to 5. Exact fractions.
 check_general_ds.py          Theorem 9 (ii) in the same way; the polynomials of Section 5.
 check_corner.py              Theorem 7. Exact, on a grid that is large enough to prove the polynomial identity.
@@ -26,6 +30,7 @@ D. Floating point, illustrations only
 thresholds_ds.c              l=2, 3, 4, 12: critical couplings and closed bounds. (Section 1.5)
 rate_ds.c                    Theorem 3: the growth rate for r_h close to r_c. (Section 7)
 small_holes.c                Hole sizes at which no coupling gives a growing l=2 mode. (Section 7)
+low_multipoles.py            Theorem 2: couplings at which l=2, 3, 4, 5 begin to grow, D=6 with y_h=0.9; the example for D=5 in Section 1.3.
 charged_modes.c              Random charged Gauss-Bonnet holes with Lambda<=0. (Section 1.6)
 cubic_modes.c                The hole of Theorem 8 and its non-extremal neighbours.
 
