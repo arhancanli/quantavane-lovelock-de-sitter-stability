@@ -1,0 +1,54 @@
+name: Checks
+on:
+  push:
+    paths: ['programs/**', '.github/workflows/checks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+# run_and_check.sh requires exactly one RESULT line in the whole output of a program, the line "RESULT ALL CHECKS PASSED",
+# and stops if the program ends with an error or if the word FAILED occurs.
+jobs:
+  proofs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: bash -eo pipefail {0}
+        working-directory: programs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Theorem 9 from the printed potential
+        run: |
+          for seed in 1 2 3; do ./run_and_check.sh python3 check_identity_ds.py $seed; ./run_and_check.sh python3 check_general_ds.py $seed; done
+      - name: Theorem 4 (b), D=7, l=3
+        run: ./run_and_check.sh python3 check_d7_l3.py
+      - name: Theorems 5, 6 and 7
+        run: |
+          python3 -m pip install --quiet sympy==1.14.0
+          ./run_and_check.sh python3 check_extremal.py
+          ./run_and_check.sh python3 check_corner.py
+          ./run_and_check.sh python3 check_tensor_lemma.py
+      - name: Theorem 8
+        run: ./run_and_check.sh python3 check_counterexample.py
+      - name: Section 7, two-sided bounds
+        run: ./run_and_check.sh python3 -u check_certificates.py certificates.json
+      - name: Master equations in the full field equations
+        run: |
+          ./run_and_check.sh python3 field_equations_charged.py
+          ./run_and_check.sh python3 field_equations_neutral.py
+          ./run_and_check.sh python3 horizon_regularity.py
+  illustrations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash -eo pipefail {0}
+        working-directory: programs
+    steps:
+      - uses: actions/checkout@v4
+      - name: Floating point, no proof
+        run: |
+          for p in thresholds_ds rate_ds small_holes charged_modes cubic_modes; do gcc -O2 -w -o "$p.out" "$p.c" -lm; echo "== $p"; "./$p.out" > "$p.txt"; tail -n 40 "$p.txt"; done
