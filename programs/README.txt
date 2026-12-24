@@ -1,5 +1,5 @@
 Programs for "Low multipoles decide: static Lovelock black holes with a positive cosmological constant or with charge"
-(Arhan Canli, Quantavane), version 2.0
+(Arhan Canli, Quantavane), version 3.0
 
 Python 3.9 or newer, no packages, except: check_extremal.py needs sympy, make_certificates.py needs numpy. The C programs need a C compiler.
 Run everything inside this folder. The last line of a check is RESULT ALL CHECKS PASSED; a check that does not pass stops with an error.
@@ -13,9 +13,14 @@ check_extremal.py            Theorem 6 (a): the polynomial with 118 terms (compu
 check_counterexample.py      Theorem 8. Exact fractions at the horizon, interval arithmetic outside.
 check_certificates.py        Section 7. Interval proof of the two-sided bounds in certificates.json (19 pairs). The certificates were found by
                              make_certificates.py in floating point; the proof does not depend on how they were found.
+charged_gb6/                 Theorem 12 (c). Interval arithmetic, two programs, with its own README.md and controls.
+                             The whole computation is started by hand (workflow charged-gb6); short.sh is a short check, not a proof.
 B. Tests of proofs that are on paper
 check_charged_criterion.py   Theorem 11. Part 1: the printed potential (72) of Takahashi in the variables of the proof, exact at random data.
                              Part 2: the three identities of the proof, computer algebra with n symbolic.
+check_charged_d6.py          Section 9: the condition of Theorem 12, the corollary for Lambda=0, Theorems 13 and 14. Exact fractions at random
+                             data; polynomial identities on grids that prove them; end points of the corollary and the comparison with
+                             Cai, Li and Sun in floating point.
 check_l2_decides.py          Theorem 2, Lemma 4: the formulas of the proof, exact fractions at random values.
 check_threshold_series.py    Theorem 10: the first two coefficients for D=5 to 11 against thresholds computed in floating point.
 check_identity_ds.py         Theorem 9 (i), from the potential (6.19) of Takahashi and Soda, W of degree 1 to 5. Exact fractions.

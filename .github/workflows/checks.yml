@@ -35,6 +35,8 @@ jobs:
           ./run_and_check.sh python3 check_extremal.py
           ./run_and_check.sh python3 check_corner.py
           ./run_and_check.sh python3 check_tensor_lemma.py
+      - name: Section 9, formulas (Theorems 12, 13 and 14)
+        run: for seed in 1 2 3; do ./run_and_check.sh python3 check_charged_d6.py $seed; done
       - name: Theorem 8
         run: ./run_and_check.sh python3 check_counterexample.py
       - name: Section 7, two-sided bounds
@@ -44,6 +46,17 @@ jobs:
           ./run_and_check.sh python3 field_equations_charged.py
           ./run_and_check.sh python3 field_equations_neutral.py
           ./run_and_check.sh python3 horizon_regularity.py
+  charged_gb6_short:
+    # Some controls and one share for Theorem 12 (c). The whole computation is the workflow charged-gb6, started by hand.
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        shell: bash -eo pipefail {0}
+        working-directory: programs/charged_gb6
+    steps:
+      - uses: actions/checkout@v4
+      - run: ../run_and_check.sh ./short.sh
   illustrations:
     runs-on: ubuntu-latest
     timeout-minutes: 30
