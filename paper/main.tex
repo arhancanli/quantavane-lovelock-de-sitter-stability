@@ -10,7 +10,7 @@
 \emergencystretch=1.5em
 \title{Low multipoles decide: static Lovelock black holes\\ with a positive cosmological constant or with charge}
 \author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
-\date{Preprint, version 3.0, 24 December 2026. Not peer reviewed.}
+\date{Preprint, version 3.1, 30 December 2026. Not peer reviewed.}
 \begin{document}
 \maketitle
 \begin{abstract}\noindent
@@ -44,7 +44,7 @@ A \emph{growing mode} is a solution of the linearised equations proportional to 
 Theorem~\ref{one} is the main result. It replaces Theorem~2 of version 1.0, which needed a condition on signs and is now Lemma~\ref{onel}(b); the numbers of all other theorems up to~\ref{B} are those of version 1.0.
 \setcounter{theorem}{1}
 \begin{theorem}[the mode $l=2$ decides]\label{one} Assume \emph{(H1)}, \emph{(H2)} and $n\ge3$. No mode grows if and only if $T$ and $1/T$ are convex on $(r_h,r_c)$ and no scalar mode with $l=2$ grows.\end{theorem}
-(H1) and (H2) say: a round horizon, two simple horizons with $f>0$ between them, no ghosts. Under these conditions, if $T$ and $1/T$ are convex and some mode of any type grows, then the scalar mode with $l=2$ grows. Whether it does is a question about one solution of one linear equation: let $u$ be the solution of \eqref{ueq} with $\s=0$, $\g=2(n+1)$ that is regular at $r_h$ with $u(r_h)=1$; the mode grows if and only if $u$ has a zero in $(r_h,r_c)$ (Section~\ref{sAC}). The theorem does not say which multipoles grow besides $l=2$. The condition on $1/T$ cannot be dropped: in floating point, for $D=5$, $r_h/r_c=0.3$ and $\al/r_h^2=0.3445$ in Gauss--Bonnet gravity, $l=3$ grows and $l=2$ does not, and there $1/T$ is not convex.
+(H1) and (H2) say: a round horizon, two simple horizons with $f>0$ between them, no ghosts. Under these conditions, if $T$ and $1/T$ are convex and some mode of any type grows, then the scalar mode with $l=2$ grows. Whether it does is a question about one solution of one linear equation: let $u$ be the solution of \eqref{ueq} with $\s=0$, $\g=2(n+1)$ that is regular at $r_h$ with $u(r_h)=1$; the mode grows if and only if $u$ has a zero in $(r_h,r_c)$ (Section~\ref{sAC}). The theorem does not say which multipoles grow besides $l=2$; in \cite{C5} it is proved that the number of growing scalar modes does not increase with $l$ if and only if $1/T$ is convex. The condition on $1/T$ cannot be dropped: in floating point, for $D=5$, $r_h/r_c=0.3$ and $\al/r_h^2=0.3445$ in Gauss--Bonnet gravity, $l=3$ grows and $l=2$ does not, and there $1/T$ is not convex.
 
 \setcounter{theorem}{0}
 \begin{theorem}\label{A} Assume \emph{(H1)}, \emph{(H2)} and $n\ge3$.
@@ -158,7 +158,8 @@ $D$&$r_h/r_c$&no growth at $\hat\al=$&growth at $\hat\al=$&$D$&$r_h/r_c$&no grow
 \item Single modes of the linearised equations. No rate of decay, no sums of infinitely many modes, nothing non-linear.
 \item The master equations are cited. We put them into the full linearised field equations, computed from the metric without any formula for black holes, with exact arithmetic modulo a prime at random points: the neutral scalar, vector and tensor equations with a cubic term in $D=7$, and the charged scalar system in $D=5$ to $9$, with a cubic term from $D=7$ on. All field equations were satisfied. This is a test, not a proof. The charged vector and tensor equations, used in Theorem~\ref{GC}(b) and Theorem~\ref{six}(a),(b), were not tested in this way.
 \item The scalar part of Theorem~\ref{six} rests on two programs, both with interval arithmetic in double precision and outward rounding.
-\item Open: a closed threshold for $r_h/r_c<1$; which multipoles grow for $\al>0$ in $D=5$ if $y_h>\frac12$ and in $D=6$ if $y_h>\frac45$, and in general Lovelock theories; charged Gauss--Bonnet holes with $\Lambda\le0$ outside the range of Theorem~\ref{six}, that is the range left out in $D=6$, all other $D$, and $\al<0$ (more than 3000 random holes with $T$ and $1/T$ convex, each tested for one $l\in\{2,3,4\}$ in floating point, showed no growing mode); whether $l=2$ decides for charged holes with $\Lambda>0$ away from the limits of Section~\ref{ssix}; rotation.
+\item Open: a closed threshold for $r_h/r_c<1$; which multipoles grow for $\al>0$ in $D=5$ if $y_h>\frac12$ and in $D=6$ if $y_h>\frac45$, and in general Lovelock theories; charged Gauss--Bonnet holes with $\Lambda\le0$ outside the range of Theorem~\ref{six}, that is the range left out in $D=6$, all other $D$, and $\al<0$; whether $l=2$ decides for charged Gauss--Bonnet holes with $\Lambda>0$ away from the limits of Section~\ref{ssix}; rotation.
+\item For $\al<0$, $\Lambda<0$ the convexity of $T$ and $1/T$ does \emph{not} exclude growing scalar modes, and $l=2$ does not decide: for $D=7$, $\al=-\frac1{20}r_h^2$, $\la=-2r_h^{-2}$ and $0.96\,Q_{\mathrm{ext}}^2\le Q^2\le Q_{\mathrm{ext}}^2$ no mode with $l=2$ grows and a scalar mode with $l=9$ grows \cite{C5}. Version 3.0 reported here that more than 3000 random holes with $\al<0$, $T$ and $1/T$ convex, each tested for one $l\in\{2,3,4\}$ in floating point, showed no growing mode. That search missed the instability: it is confined to holes near the extremal charge, and there it is strongest at larger $l$. In cubic Lovelock gravity there are charged holes with a small $\Lambda>0$ for which $l=3$ grows and $l=2$ does not \cite{C5}.
 \item With charge, not treated at all: the electromagnetic mode with $l=1$; for $\Lambda<0$, boundary conditions other than those of the Friedrichs extension; flat and hyperbolic horizons, apart from the remark after Theorem~\ref{GC}; the growth of derivatives at an extremal horizon. With a cubic term the statement of Theorem~\ref{six} is false in $D=7$, by Theorem~\ref{X}.
 \end{itemize}
 
@@ -458,6 +459,7 @@ AI tools were used for assistance in all parts of this work: finding and writing
 \bibitem{CLS} R.-G.~Cai, L.~Li, H.-T.~Sun, Instability in charged Gauss--Bonnet--de~Sitter black holes, Phys.\ Rev.\ D 105 (2022) 064032, arXiv:2109.06425.
 \bibitem{C1} A.~Canli, The large-multipole test is exact for static Lovelock black holes with non-positive cosmological constant, preprint, December 2026, \url{https://github.com/arhancanli/quantavane-lovelock-stability-test}.
 \bibitem{C2} A.~Canli, Charged static black holes with a cosmological constant: exactly one critical charge in every dimension $D\ge7$, preprint, version 3.0, December 2026, \url{https://github.com/arhancanli/quantavane-charged-black-hole-stability}.
+\bibitem{C5} A.~Canli, When does one multipole decide the stability of a black hole?, preprint, version 1.0, December 2026, \url{https://github.com/arhancanli/quantavane-one-multipole-decides}.
 \bibitem{CaL} V.~Cardoso, J.~P.~S.~Lemos, Quasinormal modes of the near extremal Schwarzschild--de~Sitter black hole, Phys.\ Rev.\ D 67 (2003) 084020, arXiv:gr-qc/0301078.
 \bibitem{CLM} V.~Cardoso, M.~Lemos, M.~Marques, On the instability of Reissner--Nordstr\"om black holes in de~Sitter backgrounds, Phys.\ Rev.\ D 80 (2009) 127502, arXiv:1001.0019.
 \bibitem{CL} B.~Chen, P.-C.~Li, Static Gauss--Bonnet black holes at large $D$, JHEP 05 (2017) 025, arXiv:1703.06381.
