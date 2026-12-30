@@ -1,6 +1,6 @@
 # Low multipoles decide: static Lovelock black holes with a positive cosmological constant or with charge
 
-**Arhan Canli** (Quantavane). Preprint, version 3.0, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 3.1, 30 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 A static black hole of Lovelock gravity is unstable at large multipole number l unless T and 1/T, two functions of the radius introduced by Takahashi and Soda ([1008.1385](https://arxiv.org/abs/1008.1385), [1008.1618](https://arxiv.org/abs/1008.1618)), are convex outside the horizon. For a neutral hole with cosmological constant Λ ≤ 0 this test is exact ([quantavane-lovelock-stability-test](https://github.com/arhancanli/quantavane-lovelock-stability-test)). For Λ > 0 and for charged holes it is not. This paper says what replaces it.
 
@@ -42,7 +42,8 @@ D = n + 2 is the dimension, γ = l(l + n − 1), J = 2 − TT''/T'². Theorems 1
 - These results use a computer: D = 7, l = 3 in Theorem 4(b), Theorem 6(a), Theorem 8, Theorem 12(c) with the statement for Λ = 0, and the table of two-sided bounds. Theorems 2, 10, 11, 13 and 14 do not.
 - Theorem 12(c) does not decide the scalar modes of holes with α < r_h²/20, L r_h² > 1 and Q² > 0.85 Q_ext², all three at once: large, nearly extremal anti-de Sitter holes with small coupling. For Λ < 0 "no mode grows" means that the master variables vanish at infinity; other boundary conditions are not treated.
 - Not treated with charge: the electromagnetic mode with l = 1, flat and hyperbolic horizons, the growth of derivatives at an extremal horizon. With a cubic term the statement of Theorem 12 is false in D = 7 (Theorem 8).
-- Open: which multipoles grow for positive coupling in D = 5 if y_h > 1/2 and in D = 6 if y_h > 4/5, and in general Lovelock theories; charged Gauss–Bonnet holes with Λ ≤ 0 in other dimensions or with negative coupling; whether l = 2 decides for all charged holes with Λ > 0; rotation.
+- Open: which multipoles grow for positive coupling in D = 5 if y_h > 1/2 and in D = 6 if y_h > 4/5, and in general Lovelock theories; charged Gauss–Bonnet holes with Λ ≤ 0 in other dimensions or with negative coupling; whether l = 2 decides for charged Gauss–Bonnet holes with Λ > 0; rotation.
+- With charge l = 2 does not decide in general, also when T and 1/T are convex: Gauss–Bonnet gravity with negative coupling and Λ < 0, and cubic Lovelock gravity with Λ = 0 or small Λ > 0. See [quantavane-one-multipole-decides](https://github.com/arhancanli/quantavane-one-multipole-decides).
 
 ## Credits
 - Cuyubamba, Konoplya and Zhidenko ([1604.03604](https://arxiv.org/abs/1604.03604)): the discovery of the l = 2 instability for Λ > 0, its numerical thresholds, which our formulas reproduce, and the picture of the unstable region as a union of two regions, which Theorem 2 proves to be complete.
@@ -66,6 +67,7 @@ Section 1.7 of the paper lists where we looked for earlier work and where we did
 Details are in `programs/README.txt`. Every check ends with one line `RESULT ALL CHECKS PASSED` or with exit code 1. The interval arithmetic for Theorem 12(c) is in `programs/charged_gb6`; the whole computation (38 jobs) is the workflow `charged-gb6`, started by hand, and only its last line `RESULT COMPLETE: all shares closed` counts. On each push only a short check runs.
 
 ## Versions
+- 3.1 (30 December 2026): the item on open questions is corrected. A random search with negative coupling had shown no growing mode; such modes exist near the extremal charge, at larger l. No theorem and no proof has changed.
 - 3.0: Section 9 (Theorems 12, 13, 14, the statement for Λ = 0, D = 6) with programs; it replaces the paragraph on an incomplete computation in 2.0. Credit to Ge and others, which was missing. Limits and search extended. All theorems of 2.0 keep their numbers and statements.
 - 2.0: Theorem 2 without a condition on signs (it closes the case D = 6, 4/5 < y_h ≤ 2√6/5, left open in 1.0); Theorem 4(c) for D = 6 without a bound on y_h, and 4(f); Theorems 10 and 11; the corollary on the stability diagrams; more credits. The other theorems are unchanged, except that Theorem 9 allows a slightly larger class of functions.
 - 1.0 (24 December 2026): first version.
